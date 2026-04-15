@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="myPicture.jpeg" />
+    <Content Include="myroot\approved.pdf" />
+    <Content Include="myroot\Capture.PNG" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="myroot\" />
+    <Folder Include="wwwroot\" />
+  </ItemGroup>
+
+</Project>
